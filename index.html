@@ -1,0 +1,256 @@
+﻿<!DOCTYPE html> 
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#123c32">
+    <meta name="description" content="گالری ترند؛ مجموعه‌ای از اکسسوری‌های خاص و جذاب">
+    <title>گالری ترند | Gallery Trend</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="announcement">
+        <span>زیبایی در جزئیات است</span>
+        <span class="announcement-separator">✦</span>
+        <span>به دنیای اکسسوری‌های گالری ترند خوش آمدید</span>
+    </div>
+
+    <header class="site-header">
+        <div class="header-inner">
+
+            <button class="mobile-menu-button" id="mobileMenuButton" aria-label="باز کردن منو">
+                <span></span><span></span><span></span>
+            </button>
+
+            <a class="brand" href="#" aria-label="صفحه اصلی گالری ترند">
+                <img src="assets/images/logo.jpg" alt="لوگوی گالری ترند"
+                     class="brand-logo"
+                     onload="this.nextElementSibling.style.display='none'"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <span class="brand-fallback">
+                    <span class="brand-monogram">GT</span>
+                    <span class="brand-name">گالری ترند</span>
+                    <span class="brand-subtitle">GALLERY TREND</span>
+                </span>
+            </a>
+
+            <nav class="main-nav" id="mainNav">
+                <a class="nav-link active" href="#home">خانه</a>
+                <a class="nav-link" href="#categories">شب‌تاب</a>
+                  <a class="nav-link" href="#categories">بدلیجات</a>
+                <a class="nav-link" href="#categories">پیکسل</a>
+                <a class="nav-link" href="#categories">قفل و اتصالات</a>
+                <a class="nav-link" href="#categories">جاکلیدی</a>
+                <a class="nav-link" href="#categories">زنجیر</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-button" id="searchToggle" aria-label="جستجو">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+                </button>
+                <button class="icon-button cart-button" id="cartButton" aria-label="سبد خرید">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.5L21 8H6"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>
+                    <span class="cart-count" id="cartCount">۰</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="search-panel" id="searchPanel">
+            <input type="search" id="searchInput" placeholder="جستجو در محصولات..." autocomplete="off">
+            <span>برای جستجو، نام محصول را وارد کنید</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">GALLERY TREND · ACCESSORIES</span>
+                <h1>جزئیات کوچک،<br><em>تفاوت‌های بزرگ</em></h1>
+                <p>اکسسوری‌هایی برای سلیقه‌های خاص؛ انتخابی متفاوت برای استایل روزمره شما.</p>
+                <a class="primary-button" href="#products">مشاهده محصولات <span>←</span></a>
+                <div class="hero-note"><span class="note-line"></span> انتخابی از گالری ترند</div>
+            </div>
+
+            <div class="hero-art" aria-label="لوگوی اصلی گالری ترند">
+                <div class="hero-logo-frame">
+                    <img
+                        src="assets/images/logo.jpg"
+                        alt="لوگوی اصلی گالری ترند"
+                        class="hero-brand-image">
+                </div>
+            </div>
+            <div class="hero-index"><span>۰۱</span><i></i><span>۰۳</span></div>
+        </section>
+
+        <section class="trust-strip">
+            <div><span class="trust-icon">✧</span><span>تنوع در انتخاب</span></div>
+            <div><span class="trust-icon">◇</span><span>جزئیات متفاوت</span></div>
+            <div><span class="trust-icon">✦</span><span>مناسب سلیقه شما</span></div>
+        </section>
+
+        <section class="section categories-section" id="categories">
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">EXPLORE COLLECTION</span>
+                    <h2>دسته‌بندی محصولات</h2>
+                </div>
+                <p>دنیایی از جزئیات کوچک و دوست‌داشتنی</p>
+            </div>
+
+            <div class="category-grid">
+                <button class="category-card category-glow" data-category="شب‌تاب">
+    <span class="category-symbol">✧</span>
+    <span class="category-title">شب‌تاب</span>
+    <span class="category-en">GLOW IN THE DARK</span>
+    <span class="category-arrow">↙</span>
+</button>
+                <button class="category-card category-glow" data-category="شب‌تاب">
+                    <span class="category-symbol">✧</span>
+                    <span class="category-title">بدلیجات</span>
+                    <span class="category-en">JULERY</span>
+                    <span class="category-arrow">↙</span>
+                </button>
+                <button class="category-card category-pixel" data-category="پیکسل">
+                    <span class="category-symbol">✿</span>
+                    <span class="category-title">پیکسل</span>
+                    <span class="category-en">PINS & PIXELS</span>
+                    <span class="category-arrow">↙</span>
+                </button>
+                <button class="category-card category-lock" data-category="قفل و اتصالات">
+                    <span class="category-symbol">◇</span>
+                    <span class="category-title">قفل و اتصالات</span>
+                    <span class="category-en">CLASPS & CONNECTORS</span>
+                    <span class="category-arrow">↙</span>
+                </button>
+                <button class="category-card category-key" data-category="جاکلیدی">
+                    <span class="category-symbol">⌘</span>
+                    <span class="category-title">جاکلیدی</span>
+                    <span class="category-en">KEYCHAINS</span>
+                    <span class="category-arrow">↙</span>
+                </button>
+                <button class="category-card category-chain" data-category="زنجیر">
+                    <span class="category-symbol">∞</span>
+                    <span class="category-title">زنجیر</span>
+                    <span class="category-en">CHAINS</span>
+                    <span class="category-arrow">↙</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="section products-section" id="products">
+            <div class="section-heading products-heading">
+                <div>
+                    <span class="section-kicker">CURATED FOR YOU</span>
+                    <h2>منتخب گالری ترند</h2>
+                </div>
+                <a class="text-link" href="#products">مشاهده همه محصولات <span>←</span></a>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+
+                <article class="product-card" data-category="پیکسل" data-name="پیکسل گل">
+                    <div class="product-image product-visual visual-flower">
+                        <span class="product-label">جدید</span>
+                        <button class="favorite-button" aria-label="افزودن به علاقه‌مندی‌ها">♡</button>
+                        <div class="flower-art"><i></i><i></i><i></i><i></i><i></i><b></b></div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">پیکسل</span>
+                        <h3>پیکسل گل تزئینی</h3>
+                        <div class="product-bottom"><span class="product-price">۸۵,۰۰۰ تومان</span><button class="add-button" aria-label="افزودن به سبد">+</button></div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="جاکلیدی" data-name="جاکلیدی فانتزی">
+                    <div class="product-image product-visual visual-key">
+                        <button class="favorite-button" aria-label="افزودن به علاقه‌مندی‌ها">♡</button>
+                        <div class="key-art"><div class="key-ring"></div><div class="key-body">✦</div></div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">جاکلیدی</span>
+                        <h3>جاکلیدی فانتزی</h3>
+                        <div class="product-bottom"><span class="product-price">۱۲۰,۰۰۰ تومان</span><button class="add-button" aria-label="افزودن به سبد">+</button></div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="زنجیر" data-name="زنجیر تزئینی">
+                    <div class="product-image product-visual visual-chain">
+                        <span class="product-label">پرفروش</span>
+                        <button class="favorite-button" aria-label="افزودن به علاقه‌مندی‌ها">♡</button>
+                        <div class="chain-art"><span></span><span></span><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">زنجیر</span>
+                        <h3>زنجیر تزئینی</h3>
+                        <div class="product-bottom"><span class="product-price">۹۵,۰۰۰ تومان</span><button class="add-button" aria-label="افزودن به سبد">+</button></div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="شب‌تاب" data-name="آویز شب‌تاب">
+                    <div class="product-image product-visual visual-glow">
+                        <button class="favorite-button" aria-label="افزودن به علاقه‌مندی‌ها">♡</button>
+                        <div class="glow-art"><div class="glow-star">✦</div></div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">شب‌تاب</span>
+                        <h3>آویز شب‌تاب</h3>
+                        <div class="product-bottom"><span class="product-price">۷۵,۰۰۰ تومان</span><button class="add-button" aria-label="افزودن به سبد">+</button></div>
+                    </div>
+                </article>
+
+            </div>
+            <p class="no-results" id="noResults" hidden>محصولی با این مشخصات پیدا نشد.</p>
+        </section>
+
+        <section class="promo-section">
+            <div class="promo-decoration">GT</div>
+            <div class="promo-content">
+                <span class="section-kicker">A LITTLE SOMETHING SPECIAL</span>
+                <h2>استایل تو،<br>امضای توست.</h2>
+                <p>جزئیاتی را انتخاب کن که داستان تو را روایت می‌کنند.</p>
+                <a href="#categories" class="promo-link">کشف مجموعه‌ها <span>←</span></a>
+            </div>
+            <div class="promo-side-note">GALLERY TREND — ACCESSORIES</div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <div class="footer-monogram">GT</div>
+                <h2>گالری ترند</h2>
+                <span>GALLERY TREND</span>
+                <p>اکسسوری‌هایی برای بیان سلیقه و شخصیت شما.</p>
+            </div>
+            <div class="footer-column">
+                <h3>دسترسی سریع</h3>
+                <a href="#home">صفحه اصلی</a>
+                <a href="#categories">دسته‌بندی محصولات</a>
+                <a href="#products">محصولات</a>
+            </div>
+            <div class="footer-column">
+                <h3>راهنمای خرید</h3>
+                <a href="#">نحوه ثبت سفارش</a>
+                <a href="#">شرایط ارسال</a>
+                <a href="#">پرسش‌های متداول</a>
+            </div>
+            <div class="footer-column footer-contact">
+                <h3>ارتباط با ما</h3>
+                <p>برای دریافت اطلاعات بیشتر با ما در ارتباط باشید.</p>
+                <span>شبکه‌های اجتماعی گالری ترند</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>تمامی حقوق برای گالری ترند محفوظ است.</span>
+            <span>GALLERY TREND © ۲۰۲۶</span>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
+
